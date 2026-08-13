@@ -1,0 +1,47 @@
+# ================================
+# Eclipse
+# ================================
+.classpath
+.project
+.settings/
+
+# ================================
+# Build / compiled files
+# ================================
+build/
+bin/
+target/
+*.class
+
+# ================================
+# Local configuration / secrets
+# ================================
+src/main/resources/config.properties
+.env
+.env.*
+credentials.json
+secrets.json
+
+# ================================
+# Logs
+# ================================
+*.log
+
+# ================================
+# OS files
+# ================================
+.DS_Store
+Thumbs.db
+
+# ================================
+# Temporary files
+# ================================
+*.tmp
+*.temp
+
+# ================================
+# Eclipse / server generated files
+# ================================
+.metadata/
+Servers/
+.factorypath

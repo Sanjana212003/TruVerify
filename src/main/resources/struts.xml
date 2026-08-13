@@ -1,0 +1,58 @@
+<!DOCTYPE struts PUBLIC
+"-//Apache Software Foundation//DTD Struts Configuration 2.5//EN"
+"http://struts.apache.org/dtds/struts-2.5.dtd">
+
+<struts>
+
+    <!-- IMPORTANT -->
+    <constant name="struts.action.extension" value="action,"/>
+    <constant name="struts.enable.DynamicMethodInvocation" value="false"/>
+
+    <package name="default" namespace="/" extends="struts-default">
+
+        <!-- DEFAULT HOME -->
+        <default-action-ref name="home"/>
+
+        <!-- HOME -->
+        <action name="home">
+            <result>/jsp/home.jsp</result>
+        </action>
+
+        <!-- LOGIN -->
+        <action name="login">
+            <result>/jsp/login.jsp</result>
+        </action>
+
+        <action name="doLogin" class="com.truverify.action.LoginAction">
+            <result name="success">/jsp/dashboard.jsp</result>
+            <result name="error">/jsp/login.jsp</result>
+        </action>
+
+        <!-- REGISTER -->
+        <action name="register">
+            <result>/jsp/verifyCustomer.jsp</result>
+        </action>
+
+        <action name="verifyCustomer" class="com.truverify.action.VerifyCustomerAction">
+            <result name="success">/jsp/register.jsp</result>
+            <result name="error">/jsp/verifyCustomer.jsp</result>
+        </action>
+
+        <action name="saveUser" class="com.truverify.action.RegisterAction">
+            <result name="success">/jsp/login.jsp</result>
+            <result name="error">/jsp/register.jsp</result>
+        </action>
+
+        <!-- KYC -->
+        <action name="kyc">
+            <result>/jsp/kyc.jsp</result>
+        </action>
+
+        <action name="submitKyc" class="com.truverify.action.SubmitKycAction">
+            <result name="success">/jsp/kycResult.jsp</result>
+            <result name="error">/jsp/kyc.jsp</result>
+        </action>
+
+    </package>
+
+</struts>

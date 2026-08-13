@@ -1,0 +1,153 @@
+/* GLOBAL RESET */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+}
+
+/* HEADER (Axis Theme) */
+.header {
+    background: linear-gradient(to right, #AE275F, #EB1165);
+    color: white;
+    padding: 18px 30px;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* MAIN CONTAINER */
+.container {
+    width: 90%;
+    max-width: 900px;
+    margin: 40px auto;
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0px 5px 20px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+/* FORM BOX (CENTERED FORM) */
+.form-box {
+    width: 400px;
+    margin: auto;
+}
+
+/* FORM ROW (LABEL + INPUT) */
+.form-row {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.form-row label {
+    margin-bottom: 6px;
+    font-weight: 600;
+    color: #333;
+}
+
+/* INPUT FIELDS */
+.input-field {
+    padding: 12px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    transition: 0.3s;
+}
+
+.input-field:focus {
+    border-color: #EB1165;
+    outline: none;
+    box-shadow: 0 0 5px rgba(235,17,101,0.3);
+}
+
+/* BUTTONS */
+.btn {
+    background: linear-gradient(to right, #AE275F, #EB1165);
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    opacity: 0.9;
+}
+
+/* FULL WIDTH BUTTON */
+.full-btn {
+    width: 100%;
+}
+
+/* LINKS (BUTTON STYLE) */
+a.btn {
+    display: inline-block;
+    text-decoration: none;
+    text-align: center;
+}
+
+/* ERROR MESSAGE */
+.error {
+    color: red;
+    margin-top: 10px;
+}
+
+/* SUCCESS MESSAGE */
+.success {
+    color: green;
+    margin-top: 10px;
+}
+
+/* KYC VIDEO (CAMERA) */
+video {
+    width: 300px;
+    height: 200px;
+    border-radius: 10px;
+    background-color: black;
+    object-fit: cover;
+}
+
+/* FILE INPUT */
+input[type="file"] {
+    border: none;
+}
+
+/* SECTION TITLE */
+h2 {
+    margin-bottom: 25px;
+}
+
+/* TABLE FORM ALIGNMENT */
+.form-table {
+    margin: auto;
+    border-spacing: 15px;
+}
+
+.form-table td:first-child {
+    text-align: right;
+    font-weight: 600;
+    padding-right: 10px;
+    width: 180px;
+}
+
+.form-table td:last-child {
+    text-align: left;
+}
+/* RESPONSIVE DESIGN */
+@media (max-width: 600px) {
+
+    .container {
+        padding: 20px;
+    }
+
+    .form-box {
+        width: 100%;
+    }
+
+    video {
+        width: 100%;
+        height: auto;
+    }
+}

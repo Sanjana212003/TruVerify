@@ -1,0 +1,52 @@
+<web-app xmlns="https://jakarta.ee/xml/ns/jakartaee"
+         version="5.0">
+
+    <display-name>TruVerify</display-name>
+
+    <!-- Welcome File -->
+    <welcome-file-list>
+        <welcome-file>home.action</welcome-file>
+    </welcome-file-list>
+
+    <!-- ================= CUSTOM REDIRECT FILTER ================= -->
+    <filter>
+        <filter-name>actionRedirect</filter-name>
+        <filter-class>com.truverify.filter.ActionRedirectFilter</filter-class>
+    </filter>
+
+    <!-- FIRST (VERY IMPORTANT) -->
+    <filter-mapping>
+        <filter-name>actionRedirect</filter-name>
+        <url-pattern>/*</url-pattern>
+    </filter-mapping>
+
+    <!-- ================= STRUTS FILTER ================= -->
+    <filter>
+        <filter-name>struts2</filter-name>
+        <filter-class>org.apache.struts2.dispatcher.filter.StrutsPrepareAndExecuteFilter</filter-class>
+    </filter>
+
+    <!-- SECOND -->
+    <filter-mapping>
+        <filter-name>struts2</filter-name>
+        <url-pattern>*.action</url-pattern>
+    </filter-mapping>
+
+    <!-- ================= STATIC FILE BYPASS ================= -->
+    <context-param>
+        <param-name>struts.action.excludePattern</param-name>
+        <param-value>
+            ^/models/.*,
+            ^/js/.*,
+            ^/css/.*,
+            ^/images/.*,
+            ^/favicon.ico$
+        </param-value>
+    </context-param>
+    
+    <!-- ================= SCHEDULER ================= -->
+    <listener>
+    <listener-class>com.truverify.scheduler.AppStartupListener</listener-class>
+	</listener>
+
+</web-app>
